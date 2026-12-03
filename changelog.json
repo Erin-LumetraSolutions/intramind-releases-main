@@ -1,5 +1,107 @@
 [
   {
+    "version": "1.7.15",
+    "changes": [
+      "Changed: on an install with foreign-currency documents, totals in answers and on the dashboard are converted to your home currency at each document's own rate. In answers each currency is listed beneath the total; on the dashboard a note under the figure names the converted currencies.",
+      "Changed: documents in another currency without a usable exchange rate are left out of converted figures and counted in a note under the figure.",
+      "Changed: a pinned total that may add different currencies together without converting them now says so under the figure.",
+      "Changed: foreign-currency open purchase orders are not counted in the open purchase orders total; they show as unconfirmed.",
+      "Changed: Assist does not save a purchase order, sales order or bill in a foreign currency yet; enter those in EBMS.",
+      "Fixed: the bill currency check compares against your home currency instead of assuming CAD.",
+      "Changed: when IntraMind cannot read the company's currency setup, Assist now blocks saving a document printed in a foreign currency."
+    ]
+  },
+  {
+    "version": "1.7.14",
+    "changes": [
+      "Changed: dashboard money figures (the Key figures cards, the Purchaser and Sales view figures, the charts, Needs attention and the lists behind them) are now in your home currency. A document in another currency is converted at that document's own exchange rate, and a figure that includes one says so under it, for example \"Includes USD converted at each document's rate.\"",
+      "New: on a company that uses more than one currency, the lists behind the dashboard figures show each row's currency and its original amount next to the converted amount.",
+      "Fixed: sales figures on the dashboard now include credit memos, the same way the assistant's total sales answers do. On any company with credit memos these figures can read lower than before. The number of invoices shown under a sales figure is unchanged.",
+      "Changed: the cash received figures are still payments as received. On a company that uses more than one currency they say \"Payments as received; foreign-currency payments are not converted.\"",
+      "Changed: the Sales this month list now shows credit memos (marked \"credit\") and the amount of every row, and its footer reads Gross sales, Credit memos and Net sales.",
+      "Changed: because credit memos now count, the month before \"Sales, last month\" can come to $0 or less; the figure then shows no percentage, and \"New vs <month>\" only when that month had no invoices at all. A month in the Sales by month chart can also be below zero early in the month; its bar then sits on the zero line with the negative amount.",
+      "Changed: a salesperson's sales figure includes only the credit memos entered under that salesperson, so the salespeople's figures may not add up to the company's sales figure."
+    ]
+  },
+  {
+    "version": "1.7.13",
+    "changes": [
+      "Fixed: when a question's query fails on a long or binary value, the error IntraMind logs and reports no longer carries that value.",
+      "Fixed: asking for a customer's email address reads the customer's contact fields instead of failing on the email-list checkbox.",
+      "Fixed: customer and vendor names typed with different spacing or a plural (\"Northstar Metals\" for \"North Star Metal\") are now found.",
+      "Fixed: a customer or vendor name search that finds nothing is retried once with a looser match before IntraMind answers.",
+      "Fixed: \"items below minimum\" lists the same parts as the Parts to reorder card, and the cost to order them counts open purchase orders and uses the same order quantity as IntraMind's purchase-order drafts.",
+      "Fixed: \"what should I watch in my business\" answers from the Needs attention checks every time, instead of sometimes asking which area or declining.",
+      "Fixed: revenue and other financial totals grouped by currency no longer show a \"DOMESTIC\" or blank group beside the explicit home currency (for example CDN); they group by the effective currency, with the home currency taken from the dataset's currency setup. Known gap: a plain \"what does this year's revenue look like?\" on an install that has foreign-currency invoices can still add currencies into one total in some runs (live eval: 9 of 40); a server-side check for foreign-currency rows is planned."
+    ]
+  },
+  {
+    "version": "1.7.12",
+    "changes": [
+      "New: you can arrange the Key figures on your home screen. Press the pencil to move cards earlier or later, remove them, or add cards from a library (open sales orders, open purchase orders, bills due this week, cash received this week) or put back any you removed. Your arrangement is saved for you and \"Restore default\" puts the standard cards back.",
+      "Changed: the four headline figures (sales last month, owed to you, past due, you owe vendors) can now be moved or removed like any other card, and pinned answers have their own \"Pinned answers\" row below them.",
+      "Fixed: a pinned answer to a \"how many\" question (for example \"How many employees do we have?\") shows a count instead of a dollar amount (\"13\", not \"$13\"). Pins already saved with the wrong format show correctly without re-pinning."
+    ]
+  },
+  {
+    "version": "1.7.11",
+    "changes": [
+      "Fixed: when EBMS refuses the change to a purchase order while saving a bill on it, a bill you later enter on that PO by hand can no longer be undone by IntraMind.",
+      "Fixed: when Save is blocked because an earlier save of the same bill did reach EBMS, IntraMind now picks up that saved bill instead of refusing it as a duplicate.",
+      "New: \"Don't match\" warns you when a purchase order this bill could belong to has already received the stock, so it isn't received twice.",
+      "Fixed: a bill file that was already saved in the last 30 days (by you or anyone else in your company) is blocked at Save, and flagged when you upload it on its own (not in a batch of files read in the background).",
+      "New: IntraMind warns you when EBMS already has a bill that looks like the one you are saving.",
+      "Changed: when EBMS refuses to put a bill on a purchase order and gives a reason, the card shows EBMS's own reason.",
+      "Fixed: after a save on a purchase order timed out, IntraMind only counts it as saved when the PO in EBMS shows this bill's invoice and quantities; otherwise it changes nothing and asks you to check the PO in EBMS.",
+      "Fixed: when EBMS's gateway says it is too busy, IntraMind treats it as no answer from EBMS.",
+      "Fixed: a new part made by an earlier save attempt that timed out now gets its price check, so a part with no price is still named on the saved card.",
+      "Fixed: when IntraMind can't read a folder's price levels, a draft with a new part no longer fails to open; the card just leaves out the folder's Sales GL."
+    ]
+  },
+  {
+    "version": "1.7.10",
+    "changes": [
+      "New: a library of fixed dashboard cards you can add to the Pinned row from Settings. The first four (open sales orders, open purchase orders, bills due this week, cash received this week) are on by default; click one to see its rows."
+    ]
+  },
+  {
+    "version": "1.7.9",
+    "changes": [
+      "Changed: the Terms now describe IntraMind Assist; you will be asked to accept them again."
+    ]
+  },
+  {
+    "version": "1.7.8",
+    "changes": [
+      "New: a draft made from a document or a typed request now says \"Prepared with AI. Check it against the original before you save.\" A part import whose folder was suggested by AI says so too.",
+      "Changed: IntraMind no longer writes the AI's description of a document it could not use, or the AI service's error text, into its log.",
+      "New: IntraMind tells Lumetra's admin portal whether its daily Assist cleanup ran or was held back, so Lumetra can act on it. Only status and times are sent.",
+      "Changed: uninstalling IntraMind now lists any IntraMind data file kept outside its folders so it can be deleted."
+    ]
+  },
+  {
+    "version": "1.7.7",
+    "changes": [
+      "Fixed: a sales order read from a customer's PO now keeps the PO's printed subtotal, tax and total. After saving, the order says whether EBMS's total fits the PO's, and when it doesn't, the warning names the PO's printed total: when EBMS's total is higher, the PO may have a discount EBMS didn't apply; when EBMS's total is lower than the PO's, the PO may include freight or fees EBMS didn't add. IntraMind never applies the discount or changes a price on its own: check the prices, and Undo if they need changing."
+    ]
+  },
+  {
+    "version": "1.7.5",
+    "changes": [
+      "Fixed: Undo no longer deletes a new customer, vendor or part that someone already used in EBMS before IntraMind's copy of the data caught up: Undo now asks EBMS directly before deleting, and keeps the record when EBMS says it's in use.",
+      "Changed: When IntraMind can't check whether a record is used, Undo keeps it and says so, instead of saying it's used on other documents.",
+      "Fixed: A delete that EBMS finished but didn't answer is now counted as done."
+    ]
+  },
+  {
+    "version": "1.7.4",
+    "changes": [
+      "Fixed: a new part made by a draft or a part import is no longer left at a cost of 0, or without the count type you picked, without anyone being told. When EBMS doesn't confirm the cost, the part still counts as made (Undo removes it as before) and the card says to check it in EBMS. A retry, or the end of the import, reads the part and puts the cost back only if EBMS still shows 0, so a cost changed in EBMS since is never overwritten.",
+      "Fixed: part numbers with / # ? % & + or a space are sent to EBMS as exactly that part, so a part import no longer shows them as not in EBMS, and IntraMind never reads or updates one part in place of another.",
+      "Changed: when EBMS refuses one part in an import for a business reason, that part is listed with EBMS's reason and the import goes on. A refusal of your EBMS user's rights still stops the import, and so does EBMS refusing the first 10 parts for the same reason."
+    ]
+  },
+  {
     "version": "1.7.3",
     "changes": [
       "Fixed: a bill saved on a purchase order is now checked against the PO as EBMS has it at that moment, so a line added or changed in EBMS since IntraMind's copy was updated is no longer added a second time. When the PO changed in EBMS after the draft was shown (or it is no longer the PO the draft was matched to), the save is refused and the draft shows the PO as it is now. If EBMS can't be read when the draft is opened, the card says so and saving checks EBMS again.",
