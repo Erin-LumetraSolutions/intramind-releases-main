@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.7.16",
+    "changes": [
+      "Fixed: on a company whose data has no currency list, summary questions no longer fail with a \"relation does not exist\" error. IntraMind stops mentioning the currency list there, and if the company has documents in another currency it shows each currency's total separately.",
+      "Changed: when a question reads a table this company does not have, the automatic retry is now told so plainly.",
+      "Changed: on the dashboard, Needs attention now says how many sales orders and vendor bills are not in the dollar figure, for example \"$45,210 open (2 not included)\"."
+    ]
+  },
+  {
     "version": "1.7.15",
     "changes": [
       "Changed: on an install with foreign-currency documents, totals in answers and on the dashboard are converted to your home currency at each document's own rate. In answers each currency is listed beneath the total; on the dashboard a note under the figure names the converted currencies.",
