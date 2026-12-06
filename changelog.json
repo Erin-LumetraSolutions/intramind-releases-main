@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.7.17",
+    "changes": [
+      "Fixed: asking for several customers or vendors by name in one question now finds a name typed with different spacing or a plural."
+    ]
+  },
+  {
     "version": "1.7.16",
     "changes": [
       "Fixed: on a company whose data has no currency list, summary questions no longer fail with a \"relation does not exist\" error. IntraMind stops mentioning the currency list there, and if the company has documents in another currency it shows each currency's total separately.",

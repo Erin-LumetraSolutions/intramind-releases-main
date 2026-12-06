@@ -1,6 +1,6 @@
 {
-  "version": "1.7.16-main.28dcfcc",
+  "version": "1.7.17-main.d33ad99",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "d37123647accd99d7877504604217e99fc1a25b6147ecdca7a3b77883e1871a8",
-  "whats_new": "- Fixed: on a company whose data has no currency list, summary questions no longer fail with a \"relation does not exist\" error. IntraMind stops mentioning the currency list there, and if the company has documents in another currency it shows each currency's total separately.\n- Changed: when a question reads a table this company does not have, the automatic retry is now told so plainly.\n- Changed: on the dashboard, Needs attention now says how many sales orders and vendor bills are not in the dollar figure, for example \"$45,210 open (2 not included)\"."
+  "sha256": "74947616cf79450eba674c8c13fe4562a2bc16737a7b073e83b9e51bc26af02e",
+  "whats_new": "- Fixed: asking for several customers or vendors by name in one question now finds a name typed with different spacing or a plural."
 }
