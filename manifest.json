@@ -1,6 +1,6 @@
 {
-  "version": "1.7.17-main.d33ad99",
+  "version": "1.7.18-main.8c60b6f",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "74947616cf79450eba674c8c13fe4562a2bc16737a7b073e83b9e51bc26af02e",
-  "whats_new": "- Fixed: asking for several customers or vendors by name in one question now finds a name typed with different spacing or a plural."
+  "sha256": "7a84d14fec5a97f1c236e97b840917e8c4559e0af41feedc379f6293d6463e38",
+  "whats_new": "- Fixed: on installs with foreign-currency documents, 'how much do customers owe us' now shows the converted total and the (CDN) column header."
 }

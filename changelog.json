@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.7.18",
+    "changes": [
+      "Fixed: on installs with foreign-currency documents, 'how much do customers owe us' now shows the converted total and the (CDN) column header."
+    ]
+  },
+  {
     "version": "1.7.17",
     "changes": [
       "Fixed: asking for several customers or vendors by name in one question now finds a name typed with different spacing or a plural."
