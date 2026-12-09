@@ -1,6 +1,6 @@
 {
-  "version": "1.7.18-main.8c60b6f",
+  "version": "1.7.18-main.7094ea7",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "7a84d14fec5a97f1c236e97b840917e8c4559e0af41feedc379f6293d6463e38",
+  "sha256": "1237f203f55a0273b584b36502ce81a7ccf2fb59da66642834ade5df35c2479b",
   "whats_new": "- Fixed: on installs with foreign-currency documents, 'how much do customers owe us' now shows the converted total and the (CDN) column header."
 }
