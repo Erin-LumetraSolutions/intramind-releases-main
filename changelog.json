@@ -1,5 +1,32 @@
 [
   {
+    "version": "1.7.21",
+    "changes": [
+      "Fixed: choosing \"read as another type\" on a draft (for example a vendor bill read as a sales order) now keeps the document's lines. Before, it could save a sales order with no lines.",
+      "Changed: if no lines can be read as the chosen type, the draft is left as it was and a clear message says so, instead of saving an empty draft."
+    ]
+  },
+  {
+    "version": "1.7.20",
+    "changes": [
+      "Fixed: long bills and customer orders, up to 500 lines, now become drafts instead of \"too long to read in one go\".",
+      "Fixed: long documents dropped one at a time, or read again as another type, no longer fail after 100 seconds. IntraMind reads them in the background, shows how long it has been reading, and lets you stop.",
+      "Changed: long documents build their cards faster, because IntraMind looks up their parts in a few batches instead of one line at a time.",
+      "Fixed: a line that describes an inactive part now names that part and asks you to make it active or pick another, instead of offering to create a new part.",
+      "Fixed: when a vendor's cost in EBMS is for a different unit (for example per case while the part is counted each), a purchase order line no longer uses it. The line uses the part's own cost and tells you to check it.",
+      "Fixed: Undo of an older part import can now finish. Parts IntraMind can't prove the import added are left in EBMS and listed for you to check.",
+      "Changed: Clear leaves part imports that are being undone in the list and tells you how many it left.",
+      "Changed: reading a part import's history is faster."
+    ]
+  },
+  {
+    "version": "1.7.19",
+    "changes": [
+      "New: on the home dashboard you can drag a card by its grip to move it, and the Settings row for dashboard cards is now an Edit dashboard button that opens the dashboard editor.",
+      "Changed: the old checkbox list of dashboard cards in Settings is gone; add and remove cards from the editor instead."
+    ]
+  },
+  {
     "version": "1.7.18",
     "changes": [
       "Fixed: on installs with foreign-currency documents, 'how much do customers owe us' now shows the converted total and the (CDN) column header."

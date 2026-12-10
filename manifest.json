@@ -1,6 +1,6 @@
 {
-  "version": "1.7.18-main.7094ea7",
+  "version": "1.7.21-main.b7cd4f3",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "1237f203f55a0273b584b36502ce81a7ccf2fb59da66642834ade5df35c2479b",
-  "whats_new": "- Fixed: on installs with foreign-currency documents, 'how much do customers owe us' now shows the converted total and the (CDN) column header."
+  "sha256": "721836a86bed7a0237d460c61c55a588cab5e1679a996ddff3faa1135d3635a3",
+  "whats_new": "- Fixed: choosing \"read as another type\" on a draft (for example a vendor bill read as a sales order) now keeps the document's lines. Before, it could save a sales order with no lines.\n- Changed: if no lines can be read as the chosen type, the draft is left as it was and a clear message says so, instead of saving an empty draft."
 }
