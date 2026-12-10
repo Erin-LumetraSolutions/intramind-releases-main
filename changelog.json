@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.7.22",
+    "changes": [
+      "Fixed: on an install with more than one currency, the total of open purchase orders now always says how many foreign-currency purchase orders are left out of it. Before, it could say none were left out when some were."
+    ]
+  },
+  {
     "version": "1.7.21",
     "changes": [
       "Fixed: choosing \"read as another type\" on a draft (for example a vendor bill read as a sales order) now keeps the document's lines. Before, it could save a sales order with no lines.",
