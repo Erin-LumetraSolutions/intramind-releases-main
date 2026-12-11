@@ -1,6 +1,6 @@
 {
-  "version": "1.7.23-main.bfab4d4",
+  "version": "1.7.23-main.c7eb28d",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "e0bf3c46e1b9e0c56853a42c4f4f08878d1587d00ad1d46ccde7a5cb2da1190e",
+  "sha256": "ee338343ba625b739584483eb116c0f63bba9cf06898b4991718632b2819fd28",
   "whats_new": "- Fixed: choosing \"read as another type\" on a draft now also keeps the name, the PO number and the document date. For example, a vendor bill read as a sales order fills the customer name from the vendor name, so you do not retype it. Fields you already filled are never overwritten, and amounts are not carried."
 }
