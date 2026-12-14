@@ -1,6 +1,6 @@
 {
-  "version": "1.7.24-main.5bfa55d",
+  "version": "1.7.25-main.983a4c8",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "6b57503493fc77abab2fc60ecac10980e9a480e974f0f7063379d5ef8d71bf5c",
-  "whats_new": "- Fixed: asking for a field whose name has a slash in it (like Insurance/Registration) now reads that one field instead of failing on a second, made-up one.\n- Fixed: IntraMind can now tell you whether an item or a serialized unit has documents on its Documents tab, and their dates. It can't open the documents.\n- Fixed: asking for the serialized equipment in each subfolder of a folder now lists every unit, grouped by subfolder.\n- Fixed: asking when a unit or item was purchased now gives the purchase date instead of a refusal. For a serialized unit this is the unit's manufacture/purchase date field (MFG_DATE), which is normally the vendor invoice date.\n- Fixed: if a question's answer would include the contents of an attached file, IntraMind now shows only its size (for example \"<binary, 12000 bytes>\") instead of sending the file itself to your browser or to the AI model.\n- Note: these fixes (slash labels, the Documents tab, serialized units per subfolder, purchase date) were checked on demo data only; the client data that raised them could not be reached."
+  "sha256": "fb77fdf1146df9f437fe9315b5f34cfa7bed6458282ec62d44b80737f7a167ba",
+  "whats_new": "- Fixed: a question about the items in a named folder uses the folder with exactly that name first, so the same question lists the same items each time, and says which folders a partial name matched; a folder margin report lists the items sold in the period and says how many others had no sales."
 }

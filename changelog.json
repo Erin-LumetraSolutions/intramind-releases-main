@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.7.25",
+    "changes": [
+      "Fixed: a question about the items in a named folder uses the folder with exactly that name first, so the same question lists the same items each time, and says which folders a partial name matched; a folder margin report lists the items sold in the period and says how many others had no sales."
+    ]
+  },
+  {
     "version": "1.7.24",
     "changes": [
       "Fixed: asking for a field whose name has a slash in it (like Insurance/Registration) now reads that one field instead of failing on a second, made-up one.",
