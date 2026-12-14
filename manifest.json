@@ -1,6 +1,6 @@
 {
-  "version": "1.7.25-main.983a4c8",
+  "version": "1.7.26-main.1cbee10",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "fb77fdf1146df9f437fe9315b5f34cfa7bed6458282ec62d44b80737f7a167ba",
-  "whats_new": "- Fixed: a question about the items in a named folder uses the folder with exactly that name first, so the same question lists the same items each time, and says which folders a partial name matched; a folder margin report lists the items sold in the period and says how many others had no sales."
+  "sha256": "8367c71e6adcfc0637a97eee34cc57497bcc4435155fe93350ed70098a3a3b31",
+  "whats_new": "- Fixed: a folder margin report for a partial folder name says which folders matched."
 }
