@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.7.24",
+    "changes": [
+      "Fixed: asking for a field whose name has a slash in it (like Insurance/Registration) now reads that one field instead of failing on a second, made-up one.",
+      "Fixed: IntraMind can now tell you whether an item or a serialized unit has documents on its Documents tab, and their dates. It can't open the documents.",
+      "Fixed: asking for the serialized equipment in each subfolder of a folder now lists every unit, grouped by subfolder.",
+      "Fixed: asking when a unit or item was purchased now gives the purchase date instead of a refusal. For a serialized unit this is the unit's manufacture/purchase date field (MFG_DATE), which is normally the vendor invoice date.",
+      "Fixed: if a question's answer would include the contents of an attached file, IntraMind now shows only its size (for example \"<binary, 12000 bytes>\") instead of sending the file itself to your browser or to the AI model.",
+      "Note: these fixes (slash labels, the Documents tab, serialized units per subfolder, purchase date) were checked on demo data only; the client data that raised them could not be reached."
+    ]
+  },
+  {
     "version": "1.7.23",
     "changes": [
       "Fixed: choosing \"read as another type\" on a draft now also keeps the name, the PO number and the document date. For example, a vendor bill read as a sales order fills the customer name from the vendor name, so you do not retype it. Fields you already filled are never overwritten, and amounts are not carried."
