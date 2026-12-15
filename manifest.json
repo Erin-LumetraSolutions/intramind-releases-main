@@ -1,6 +1,6 @@
 {
-  "version": "1.7.26-main.1cbee10",
+  "version": "1.7.27-main.ec75a64",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "8367c71e6adcfc0637a97eee34cc57497bcc4435155fe93350ed70098a3a3b31",
-  "whats_new": "- Fixed: a folder margin report for a partial folder name says which folders matched."
+  "sha256": "aee6de193cbf8aa5ed4773c8b96d9dc0b8dfd82730fabce94f98a31b8f309460",
+  "whats_new": "- Fixed: asking for the vehicles or machines we own now lists serialized units and no longer returns look-alike parts.\n- Fixed: asking whether a unit is leased or financed now says EBMS does not record leases instead of answering no."
 }

@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.7.27",
+    "changes": [
+      "Fixed: asking for the vehicles or machines we own now lists serialized units and no longer returns look-alike parts.",
+      "Fixed: asking whether a unit is leased or financed now says EBMS does not record leases instead of answering no."
+    ]
+  },
+  {
     "version": "1.7.26",
     "changes": [
       "Fixed: a folder margin report for a partial folder name says which folders matched."
