@@ -1,6 +1,6 @@
 {
-  "version": "1.7.27-main.d67ca3a",
+  "version": "1.7.28-main.2d23705",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "e872b52ac9eaa072bb7d418a6462cd8cd1460a462dd814ccd57a8786ca6278dc",
-  "whats_new": "- Fixed: asking for the vehicles or machines we own now lists serialized units and no longer returns look-alike parts.\n- Fixed: asking whether a unit is leased or financed now says EBMS does not record leases instead of answering no."
+  "sha256": "d41e1cc4b4105683f1ec41b0946afc87c798eba4dfa6fccfc17a9070807f6d42",
+  "whats_new": "- New: Lumetra's admin portal can switch an install between Insight and Assist, rotate an install's portal key, add a new client, and restore its own data from a backup in the browser. If Assist is not set up on an install yet, the portal says why it can't switch.\n- New: the updater can now change the settings file during an update, so future setting changes arrive without anyone editing the file by hand.\n- New: the status check now reports the install's tier and whether it is linked to the portal (never the key itself).\n- Fixed: updating the portal no longer loses clients or keys. Its data now lives outside the code folder, every change is backed up first, and a removed client's key is kept, not deleted."
 }
