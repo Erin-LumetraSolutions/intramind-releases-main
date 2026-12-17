@@ -1,6 +1,6 @@
 {
-  "version": "1.7.29-main.4f57a3a",
+  "version": "2.0.0-main.b7accac",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "a03ad12fce4198af456dc2d5f44b66aecb33c8a061cd2315d0289f7735ea98b3",
-  "whats_new": "- New: a customer can install IntraMind on their own EBMS server with an activation code from Lumetra.\n- New: Lumetra's admin portal has a Pending installs list to create activation codes and follow each install until it is live.\n- Fixed: new installs now work with the portal's tier switch, key rotation and restore."
+  "sha256": "9777d4979f6e2b1731c8744adfe6f6fa06ee3371a562012528b960508f9b1569",
+  "whats_new": "- Fixed: the updater now writes the tier setting in the form every version understands, so an install set up as Insight keeps the right sign-in rules."
 }

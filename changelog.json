@@ -1,5 +1,11 @@
 [
   {
+    "version": "2.0.0",
+    "changes": [
+      "Fixed: the updater now writes the tier setting in the form every version understands, so an install set up as Insight keeps the right sign-in rules."
+    ]
+  },
+  {
     "version": "1.7.29",
     "changes": [
       "New: a customer can install IntraMind on their own EBMS server with an activation code from Lumetra.",
