@@ -1,6 +1,6 @@
 {
-  "version": "2.0.1-main.4933ddf",
+  "version": "2.0.1-main.80b0852",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "9d672125fb17185d53f8681a75799666fa73f2f72ce456de9c3bc40787ec79ae",
+  "sha256": "4f0da1333701c96c4dd940f2f1eb03d8c82708b4f2b2533a46b3eac1d8142b5d",
   "whats_new": "- Fixed: the updater checks the new version the same way on every server, and records why if a check fails, so a healthy update is no longer undone on some servers.\n- Fixed: when you type an order and name a part in the plural or add a word after its number (\"compressors\", \"0.008.1232.1 plates\"), IntraMind now finds the part."
 }
