@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.7.29",
+    "changes": [
+      "New: a customer can install IntraMind on their own EBMS server with an activation code from Lumetra.",
+      "New: Lumetra's admin portal has a Pending installs list to create activation codes and follow each install until it is live.",
+      "Fixed: new installs now work with the portal's tier switch, key rotation and restore."
+    ]
+  },
+  {
     "version": "1.7.28",
     "changes": [
       "New: Lumetra's admin portal can switch an install between Insight and Assist, rotate an install's portal key, add a new client, and restore its own data from a backup in the browser. If Assist is not set up on an install yet, the portal says why it can't switch.",
