@@ -1,6 +1,6 @@
 {
-  "version": "2.0.2-main.7eb37f7",
+  "version": "2.0.3-main.80ab68c",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "c87828778dd02dcd00df10c0a337de8b6c5ebc980f13392bb25c4edc65c86c98",
-  "whats_new": "- Changed: when installing, the INTRAMIND user in EBMS is now optional. Type SKIP at the check to go on without it; everyone signs in with their own EBMS user."
+  "sha256": "2e49cc8c999296eed8a5d62fc6c98ade1d940c77328224b57394c5f090d33a9a",
+  "whats_new": "- New: Lumetra can set up IntraMind Assist from its admin portal: the EBMS API gateway address and the company are entered there, checked by your server, and saved in one step. Your server only accepts a Koble gateway address, and nobody's EBMS password is entered in the portal."
 }
