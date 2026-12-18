@@ -1,6 +1,6 @@
 {
-  "version": "2.0.4-main.7e6c431",
+  "version": "2.0.5-main.b5fa829",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "093bc0c849234775d14bfcba257a678b7710ea70a1abeab8f8bfef149a7783b0",
-  "whats_new": "- Changed: self-service installs set up the database automatically from your EBMS serial; no need to find the Postgres admin password. If that cannot be done, the installer still asks for the password as before.\n- Changed: installing no longer asks you to create an INTRAMIND user in EBMS or run a mirror upload for it. Everyone signs in with their own EBMS user, so this step was always skipped."
+  "sha256": "a87d84b2167a3e937b67a6c7ce6259c2029230964ccf13a90f7b8a844ddeb16e",
+  "whats_new": "- Fixed: self-service installs now get the database password from the portal as intended. The request was being blocked, so the installer always fell back to asking for the password.\n- Changed: the installer no longer asks for the Postgres administrator name; it always uses postgres."
 }
