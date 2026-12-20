@@ -1,6 +1,6 @@
 {
-  "version": "2.0.7-main.4acf0a4",
+  "version": "2.0.8-main.a97c0c0",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "37645be71a7e2ec7794a788dba8a5cafc524fbd4ec343b39d872fbc24f0a2df0",
-  "whats_new": "- Fixed: asking for the lines on a purchase order with their cost now shows each item's unit cost. It used to show $0.00 for lines not yet received.\n- Fixed: when the data has changed since an earlier answer, IntraMind says it is showing the current data instead of guessing why it changed."
+  "sha256": "276fb0c8c413dbcc881b9ebfbbc9fdd49531629d35377e6e4bbc0534f9de2d06",
+  "whats_new": "- Fixed: the activity log on your IntraMind server keeps days of real activity again. Routine status checks from Lumetra's monitoring are no longer written to it every 30 seconds; failed checks are still recorded."
 }
