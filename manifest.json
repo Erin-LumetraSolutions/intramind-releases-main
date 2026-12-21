@@ -1,6 +1,6 @@
 {
-  "version": "2.0.8-main.a97c0c0",
+  "version": "2.0.9-main.cb07395",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "276fb0c8c413dbcc881b9ebfbbc9fdd49531629d35377e6e4bbc0534f9de2d06",
-  "whats_new": "- Fixed: the activity log on your IntraMind server keeps days of real activity again. Routine status checks from Lumetra's monitoring are no longer written to it every 30 seconds; failed checks are still recorded."
+  "sha256": "715a28f877c868f1fc3062c0db9302a33eb0ecf3aaf52bc5d9bcc2649cae18d0",
+  "whats_new": "- Fixed: if a large Windows update removes the files IntraMind uses to stay reachable online, IntraMind now restores them by itself within a few hours instead of staying offline until someone fixes it by hand."
 }

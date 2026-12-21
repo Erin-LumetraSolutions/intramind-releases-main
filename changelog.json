@@ -1,5 +1,11 @@
 [
   {
+    "version": "2.0.9",
+    "changes": [
+      "Fixed: if a large Windows update removes the files IntraMind uses to stay reachable online, IntraMind now restores them by itself within a few hours instead of staying offline until someone fixes it by hand."
+    ]
+  },
+  {
     "version": "2.0.8",
     "changes": [
       "Fixed: the activity log on your IntraMind server keeps days of real activity again. Routine status checks from Lumetra's monitoring are no longer written to it every 30 seconds; failed checks are still recorded."
