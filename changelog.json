@@ -1,5 +1,11 @@
 [
   {
+    "version": "2.0.10",
+    "changes": [
+      "Security: on servers where IntraMind was first installed before version 1.5.6, the folder that holds its settings is now restricted to Windows administrators, the same as on newer installs."
+    ]
+  },
+  {
     "version": "2.0.9",
     "changes": [
       "Fixed: if a large Windows update removes the files IntraMind uses to stay reachable online, IntraMind now restores them by itself within a few hours instead of staying offline until someone fixes it by hand."

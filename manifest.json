@@ -1,6 +1,6 @@
 {
-  "version": "2.0.9-main.cb07395",
+  "version": "2.0.10-main.11746bf",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "715a28f877c868f1fc3062c0db9302a33eb0ecf3aaf52bc5d9bcc2649cae18d0",
-  "whats_new": "- Fixed: if a large Windows update removes the files IntraMind uses to stay reachable online, IntraMind now restores them by itself within a few hours instead of staying offline until someone fixes it by hand."
+  "sha256": "9f32eed5ff447d5fc346f7a6d213e85ef80aafb954543c7e485623a49c4ae44b",
+  "whats_new": "- Security: on servers where IntraMind was first installed before version 1.5.6, the folder that holds its settings is now restricted to Windows administrators, the same as on newer installs."
 }
