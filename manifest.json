@@ -1,6 +1,6 @@
 {
-  "version": "2.0.12-main.592ea03",
+  "version": "2.0.13-main.a8df6f6",
   "zip_url": "https://raw.githubusercontent.com/Erin-LumetraSolutions/intramind-releases-main/main/intramind-release.zip",
-  "sha256": "72f61ee8431cdcea4ea05355684c52a51b1cc8c9c0513ba71dfb341035303953",
-  "whats_new": "- Changed: if you use IntraMind with more than one company, you no longer need a separate entry in your authenticator app for each. The first time, enter the code you already use for the other company, and it works there too.\n- Changed: setting up two-step sign-in now goes one step at a time, with codes to scan to get the app, and signs you in as soon as you type the 6 digits. If a code doesn't work, the message says what to do.\n- Added: if you lose your phone, the sign-in page says who can reset it for you. Administrators are told when only one of them could do that.\n- Changed: Settings is tidier. Your own settings are grouped together, and administrators have separate Company and User access tabs."
+  "sha256": "228523214510d1ba74e0bd70722fcc9a6e13ec517355be4f0ea4e1d8676a8950",
+  "whats_new": "- IntraMind now follows your EBMS security settings field by field, not only by module. If EBMS hides pay rates, costs, margins, account balances or a whole screen from a user, IntraMind hides them from that user too, in answers, dashboard cards, lists and drafts. Changes made in EBMS apply within about a minute.\n- Users on the External Access level, or on a custom level, now see only what EBMS has an explicit rule for.\n- When EBMS hides part of an answer, IntraMind leaves that part out or says so in plain words.\n- Two-step sign-in is off for now while we finish testing it. There is nothing to set up, and we will let you know before it is turned on."
 }

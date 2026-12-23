@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.13",
+    "changes": [
+      "IntraMind now follows your EBMS security settings field by field, not only by module. If EBMS hides pay rates, costs, margins, account balances or a whole screen from a user, IntraMind hides them from that user too, in answers, dashboard cards, lists and drafts. Changes made in EBMS apply within about a minute.",
+      "Users on the External Access level, or on a custom level, now see only what EBMS has an explicit rule for.",
+      "When EBMS hides part of an answer, IntraMind leaves that part out or says so in plain words.",
+      "Two-step sign-in is off for now while we finish testing it. There is nothing to set up, and we will let you know before it is turned on."
+    ]
+  },
+  {
     "version": "2.0.12",
     "changes": [
       "Changed: if you use IntraMind with more than one company, you no longer need a separate entry in your authenticator app for each. The first time, enter the code you already use for the other company, and it works there too.",
