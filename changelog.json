@@ -1,5 +1,16 @@
 [
   {
+    "version": "2.0.11",
+    "changes": [
+      "Added: two-step sign-in. After the password, IntraMind asks for a 6-digit code from an authenticator app such as Microsoft Authenticator or Google Authenticator. It is on by default, and everyone has 7 days from their first sign-in after this update to set it up. \"Remember this browser for 30 days\" is there for your own computer.",
+      "Added: Settings has an Administrator settings section. Someone who is Administrator on every EBMS module can turn IntraMind off or on for each user, reset two-step sign-in for a lost phone, and turn two-step sign-in off for the company.",
+      "Changed: the Terms cover two-step sign-in and user access, so everyone is asked to accept them again.",
+      "Changed: company settings are open to people who are Administrator on an EBMS module such as Payables or Payroll. One EBMS permission that isn't a reliable sign of an administrator no longer counts.",
+      "Added: Assist can be set up on more than one dataset, each with its own EBMS API gateway. A dataset without a gateway stays read-only.",
+      "Added: Lumetra can add a dataset to IntraMind, or remove one, without a reinstall."
+    ]
+  },
+  {
     "version": "2.0.10",
     "changes": [
       "Security: on servers where IntraMind was first installed before version 1.5.6, the folder that holds its settings is now restricted to Windows administrators, the same as on newer installs."
