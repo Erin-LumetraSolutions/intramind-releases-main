@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.12",
+    "changes": [
+      "Changed: if you use IntraMind with more than one company, you no longer need a separate entry in your authenticator app for each. The first time, enter the code you already use for the other company, and it works there too.",
+      "Changed: setting up two-step sign-in now goes one step at a time, with codes to scan to get the app, and signs you in as soon as you type the 6 digits. If a code doesn't work, the message says what to do.",
+      "Added: if you lose your phone, the sign-in page says who can reset it for you. Administrators are told when only one of them could do that.",
+      "Changed: Settings is tidier. Your own settings are grouped together, and administrators have separate Company and User access tabs."
+    ]
+  },
+  {
     "version": "2.0.11",
     "changes": [
       "Added: two-step sign-in. After the password, IntraMind asks for a 6-digit code from an authenticator app such as Microsoft Authenticator or Google Authenticator. It is on by default, and everyone has 7 days from their first sign-in after this update to set it up. \"Remember this browser for 30 days\" is there for your own computer.",
