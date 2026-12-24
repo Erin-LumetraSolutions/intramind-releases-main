@@ -1,5 +1,18 @@
 [
   {
+    "version": "2.0.14",
+    "changes": [
+      "Security: IntraMind now follows your EBMS security settings field by field, not only by module. If EBMS hides pay rates, workers' timecards and hours, costs, margins, account balances or a whole screen from a user, IntraMind hides them from that user too, in answers, dashboard cards, lists and drafts. Changes made in EBMS normally apply within a few minutes.",
+      "Security: users on the External Access level, or on a custom level, see only what EBMS has an explicit rule for.",
+      "When EBMS hides something, IntraMind says so instead of showing \"none\". If EBMS hides some records from you, answers say they may not be the full picture.",
+      "Added: in Settings, someone who is Administrator on every EBMS module can turn IntraMind off or on for each user.",
+      "Changed: company settings are open to people who are Administrator on an EBMS module such as Payables or Payroll.",
+      "The Terms were updated, so everyone is asked to accept them once more.",
+      "Assist: a purchase order no longer says its costs match EBMS when there was no cost to compare them with, and a search that fails no longer offers to create a new record.",
+      "Fixed: IntraMind comes back online by itself if a large Windows update removes its connection files."
+    ]
+  },
+  {
     "version": "2.0.13",
     "changes": [
       "IntraMind now follows your EBMS security settings field by field, not only by module. If EBMS hides pay rates, costs, margins, account balances or a whole screen from a user, IntraMind hides them from that user too, in answers, dashboard cards, lists and drafts. Changes made in EBMS apply within about a minute.",
