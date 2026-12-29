@@ -79,7 +79,16 @@
       "Fixed: installing IntraMind no longer stops with \"cloudflared not found\" on servers that already have another copy of that program.",
       "Fixed: running the installer again on a working server never replaces the connection it is using.",
       "Fixed: installing IntraMind again, updating it, or removing it, leaves another Cloudflare tunnel on the same server alone.",
-      "Fixed (Assist): importing a long parts list no longer leaves out a part now and then because several parts were being saved at the same moment."
+      "Fixed (Assist): importing a long parts list no longer leaves out a part now and then because several parts were being saved at the same moment.",
+      "Fixed: tax on open sales orders was shown as $0.00 until something shipped. Answers now use the tax on the full order.",
+      "Fixed: a customer whose past-due balance is a credit is no longer counted as past due. The credit still shows in the list and in the total.",
+      "Improved: a bill whose lines, freight and tax are more than $1.00 off its total asks you before it can be saved.",
+      "Improved: with a new customer, vendor or part open, you can type a change such as \"change the phone number to 519-555-0100\".",
+      "Improved: names and addresses typed without commas, such as \"new vendor Acme Supply 88 Industrial Rd Kitchener Ontario\", go into the right fields.",
+      "Improved: when you pin a list, you can choose which row and which figure to show. A pinned customer shows their own amount, not the total of the list.",
+      "Fixed: a new part is never put in an Inactive, Obsolete or Discontinued folder on its own. You can still pick one.",
+      "Fixed: Activity names the address that really got an email while EBMS Test Mode is on.",
+      "Fixed: the largest amounts named for a long list of sales orders now also work for tax and freight."
     ]
   },
   {
