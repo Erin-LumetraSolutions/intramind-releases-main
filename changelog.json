@@ -70,7 +70,7 @@
       "Assist: \"Same as last time\" copies the parts from the vendor's or customer's last order, at today's costs and prices. A part last ordered in another unit asks for its quantity.",
       "Assist: asking for an invoice, a quote or an email says what IntraMind can do instead.",
       "Answers are shorter: the figure first, with the rest under \"More about this\". Long lists show five rows and a button for the rest.",
-      "Customer and vendor names, part numbers, and PO, order, invoice and bill numbers in an answer are links that open the record in EBMS. The first click asks if EBMS is on this computer.",
+      "Customer and vendor names, part numbers, and PO, order, invoice and bill numbers in an answer are links that open the record in EBMS. The first click asks if EBMS is on this computer. The lists behind the dashboard cards have the same links.",
       "\"Open sales order 594\", \"open this order\", \"open customer Bob's Electric\" and \"open part 1010186\" open the record in EBMS. Asking to email or print an order gives a link to it.",
       "Assist: a customer or vendor is found when you leave out the apostrophe, such as \"bobs electric\" for Bob's Electric. Before, the card offered to create a new one.",
       "Any list in an answer has an Excel button, and \"export that to excel\" does the same.",
