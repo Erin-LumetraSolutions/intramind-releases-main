@@ -2,6 +2,10 @@
   {
     "version": "2.0.15",
     "changes": [
+      "Changed: two-step sign-in is always on with IntraMind Assist. After the password, you type a code from an app on your phone. You have 7 days to set it up; until you do, you can ask questions and prepare orders, but not save, undo or email anything in EBMS.",
+      "Added: without Assist, two-step sign-in is optional. An administrator can turn it on for everyone under Settings > User access. It is off until then.",
+      "Improved: setting up two-step sign-in is easier to follow, and works with an authenticator app you already have, such as Microsoft Authenticator.",
+      "Changed: the Terms cover this, so everyone is asked to accept them again.",
       "Added: customers, vendors and parts can be entered on their own, from Create or by typing it, such as \"new customer Willow Creek Dairy, 519-555-0142\". IntraMind checks EBMS for the same name first, and Undo takes the record out again while nothing uses it.",
       "Added: type / in the message box for a list of what you can enter, such as /po, /customer and /import. A name after it fills the form, as in /po Acme.",
       "Improved: purchase orders, sales orders, bills and part imports are now typed into directly. Click any field, quantity or price and change it; totals and checks update as you go, and there is no Change or Done to press. Save always includes the last thing you typed.",
