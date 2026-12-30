@@ -18,7 +18,7 @@
       "Improved: part imports now work out the columns, whether to add or update, and what to change by comparing your file with EBMS. You are asked only when the file and EBMS can't settle it. Title rows, headings, totals, repeated rows, odd headers, missing headers and prices written as text are handled.",
       "Improved: part imports hold back values that look wrong (zero, or 10 times off), part numbers that only nearly match, and parts listed twice with different values, until you say what to do. One bad price no longer drops the whole row.",
       "Improved: part imports read vendor price lists better: Net, Dealer and Last Cost are your cost, and a Price column next to MSRP or List is too. Folder and Subfolder columns together pick the folder. A price column that could be either is asked about for new parts.",
-      "Added: part imports read old Excel files (.xls), files up to 25 MB and price lists up to 100,000 rows. One import takes 2,000 parts; upload the same file again to go on with the next ones.",
+      "Added: part imports read files up to 25 MB and price lists up to 100,000 rows. One import takes 2,000 parts; upload the same file again to go on with the next ones.",
       "Added: part imports can fill or update Description 2, Description 3, UPC, manufacturer part number and memo.",
       "Improved: when a part in the file has the same number as one in EBMS but a completely different description, the import warns you, and holds the price back if it is far off too.",
       "Fixed: when an import changed both an assembled part and its components, EBMS moved the assembled part's price along with them, so it could end up different from the file, and Undo could put back the wrong price. Components are now saved first and undone last.",
@@ -29,6 +29,12 @@
       "Fixed: when a part is bought or sold in another unit than the one it's counted in, such as a box or a lift, a purchase order or sales order for 10 pieces could be saved in EBMS as 10 boxes. IntraMind now tells EBMS which unit it means and says so on the draft. Vendor bills use the unit the vendor sells the part in.",
       "Fixed: a very large order (about 200 lines) could be saved in EBMS twice, because IntraMind stopped waiting before EBMS finished and Save again sent a second copy. IntraMind now waits longer for bigger orders, and if EBMS's answer is lost it won't send the order again while the first copy could still arrive. The message no longer says nothing was saved when that isn't certain.",
       "Fixed: a purchase order, sales order or bill draft could show a different total than EBMS saved, because EBMS keeps a set number of decimals for costs, prices and quantities. Drafts now round to your company's EBMS setting, name each line that changed, and warn after saving a purchase order or sales order if EBMS's total still differs.",
+      "Fixed: a new part with a unit filled in could not be saved. The unit is now optional: left blank, the part gets its folder's unit, which the field shows, and any unit you type replaces it.",
+      "Added: Net terms on a new customer now ask for the number of days, such as Net 45. The Terms list no longer shows early payment discounts, grace periods and terms that can only be filled in in EBMS.",
+      "Fixed: typing \"new vendor Acme with vendor ID ACME1, located in Kitchener, Ontario\" put the ID and the town in the name. Each now goes to its own field.",
+      "Fixed: a customer, vendor or part ID that is already used in EBMS now shows right under the ID as soon as you enter it, not only after pressing Save.",
+      "Improved: the quantity and price of an open order can be changed in one message, such as \"change the quantity to 5 and the price to 7.50\". For an order already in EBMS, IntraMind says to change it there and links to it, instead of offering a part import.",
+      "Improved: dashboard cards say how many credits are in the total, such as \"70 invoices, 2 credits\", so the count matches the list behind the card.",
       "Fixed: when adding a new part, the folder list was empty for companies whose folder numbers are shorter than five digits. Every folder EBMS can create a part in is now listed.",
       "Fixed: a sales order that EBMS priced at $0.00, because the customer's price level has no price for a part, was shown as fine. The saved order now warns you and names the parts.",
       "Fixed: payroll totals that leave out reimbursements could be far too low, because paychecks with no reimbursement recorded were skipped. They are now counted.",
@@ -98,7 +104,9 @@
       "Improved: when you pin a list, you can choose which row and which figure to show. A pinned customer shows their own amount, not the total of the list.",
       "Fixed: a new part is never put in an Inactive, Obsolete or Discontinued folder on its own. You can still pick one.",
       "Fixed: Activity names the address that really got an email while EBMS Test Mode is on.",
-      "Fixed: the largest amounts named for a long list of sales orders now also work for tax and freight."
+      "Fixed: the largest amounts named for a long list of sales orders now also work for tax and freight.",
+      "Fixed: asked for the price of an item on an order or invoice, IntraMind could give the total for the whole line. It now gives the price each, with the quantity and line total.",
+      "Fixed: a month's summary could say that a percentage of the month's sales was collected, by comparing sales with payments received that month. Those payments can be for older invoices, so the two are now given separately."
     ]
   },
   {
